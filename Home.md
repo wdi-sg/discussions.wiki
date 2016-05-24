@@ -1,4 +1,4 @@
-## Editing How to organize an event
+## How to organize an event
 
 ### Deciding on a date
 
