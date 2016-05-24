@@ -1,3 +1,5 @@
+## Editing How to organize an event
+
 ### Deciding on a date
 
 Use [WeBuild](https://webuild.sg/#check) to check if the date we want to hold an event does not clash with other events.
