@@ -1,4 +1,4 @@
-## How to organize an event
+## How to organize a meetup
 
 ### Deciding on a date
 
